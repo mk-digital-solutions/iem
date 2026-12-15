@@ -4,3 +4,6 @@ myCA.crt
 myCA.key
 myCert.crt
 myCert.key
+
+# CLAUDE.md é pessoal; o roteador versionado é o AGENTS.md
+CLAUDE.md
